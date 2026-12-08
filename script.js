@@ -1,1 +1,0 @@
-function filtrar(categoria, boton) { if (boton) { document.querySelectorAll("#filtros button").forEach(b => b.classList.remove("activo")); boton.classList.add("activo"); } document.querySelectorAll("[data-categoria]").forEach(item => { item.style.display = (categoria === "todos" || item.dataset.categoria === categoria) ? "block" : "none"; }); }
